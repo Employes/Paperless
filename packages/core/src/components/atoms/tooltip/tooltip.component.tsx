@@ -294,24 +294,27 @@ export class Tooltip {
 		}
 
 		this._hidden = true;
-		setTimeout(() => {
-			if (!this._hidden) {
-				return;
-			}
+		setTimeout(
+			() => {
+				if (!this._hidden) {
+					return;
+				}
 
-			if (this._cleanup) {
-				this._cleanup();
-				this._cleanup = null;
-			}
+				if (this._cleanup) {
+					this._cleanup();
+					this._cleanup = null;
+				}
 
-			// Hide the popover
-			delete this._popover.dataset.show;
+				// Hide the popover
+				delete this._popover.dataset.show;
 
-			this._popover.classList.remove('opacity-100', 'pointer-events-auto');
-			this._popover.classList.add('opacity-0', 'pointer-events-none');
+				this._popover.classList.remove('opacity-100', 'pointer-events-auto');
+				this._popover.classList.add('opacity-0', 'pointer-events-none');
 
-			this.isOpen.emit(false);
-		}, 500);
+				this.isOpen.emit(false);
+			},
+			this.variant === 'error' ? 0 : 500
+		);
 	}
 
 	private _load(popover: HTMLElement) {
