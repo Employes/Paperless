@@ -1146,6 +1146,23 @@ export class Select {
 					this._checkvalue(this.displayKey, item)
 				);
 			});
+
+			parsedItems = parsedItems.filter((item, index) => {
+				if (item.type !== 'category') {
+					return true;
+				}
+
+				const nextItem = parsedItems[index + 1];
+				if (!nextItem) {
+					return false;
+				}
+
+				if (nextItem.type !== 'category') {
+					return true;
+				}
+
+				return false;
+			});
 		}
 
 		if (!applyPagination) {
