@@ -18,6 +18,7 @@ export const Default = {
 		query,
 		'enable-filter': enableFilter,
 		'enable-filter-desktop': enableFilterDesktop,
+		'enable-export': enableExport,
 		'selected-filters-amount': selectedFiltersAmount,
 		'filter-button-template': filterButtonTemplate,
 		'enable-action': enableAction,
@@ -35,6 +36,7 @@ export const Default = {
 			items-selected-amount=${itemsSelectedAmount ?? nothing}
 			query=${query ?? nothing}
 			enable-filter=${enableFilter ?? nothing}
+			enable-export=${enableExport ?? nothing}
 			enable-filter-desktop=${enableFilterDesktop ?? nothing}
 			selected-filters-amount=${selectedFiltersAmount ?? nothing}
 			filter-button-template=${filterButtonTemplate ?? nothing}
