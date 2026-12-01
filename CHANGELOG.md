@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.35.1](https://github.com/Employes/Paperless/compare/v3.35.0...v3.35.1) (2026-12-01)
+
+### Bug Fixes
+
+- **molecules/select:** Also add mouse leave event to hide an item ([d5c3986](https://github.com/Employes/Paperless/commit/d5c3986867d40743d140103f2a890438f0fbbdbe))
+
 # [3.35.0](https://github.com/Employes/Paperless/compare/v3.34.2...v3.35.0) (2026-12-01)
 
 ### Features
