@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.35.2](https://github.com/Employes/Paperless/compare/v3.35.1...v3.35.2) (2026-12-01)
+
+### Bug Fixes
+
+- **molecules/select:** Hide categories that have no items after them ([bed4d9d](https://github.com/Employes/Paperless/commit/bed4d9d26a7361ef2661f4f5585800dbf75b591d))
+
 ## [3.35.1](https://github.com/Employes/Paperless/compare/v3.35.0...v3.35.1) (2026-12-01)
 
 ### Bug Fixes
