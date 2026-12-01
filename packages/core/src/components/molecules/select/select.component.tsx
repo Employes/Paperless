@@ -809,6 +809,14 @@ export class Select {
 							index,
 						})
 					}
+					onMouseLeave={event =>
+						this.itemHover.emit({
+							event,
+							ref: null,
+							item,
+							index,
+						})
+					}
 				>
 					{this._getDisplay(item, false, isSelected)}
 				</p-dropdown-menu-item>
