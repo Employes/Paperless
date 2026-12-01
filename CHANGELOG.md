@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [3.35.0](https://github.com/Employes/Paperless/compare/v3.34.2...v3.35.0) (2026-12-01)
+
+### Features
+
+- **atoms:** Add popover-container component ([d0d7167](https://github.com/Employes/Paperless/commit/d0d716799812c073a66261c44a268e5c521f1c40))
+
 ## [3.34.2](https://github.com/Employes/Paperless/compare/v3.34.1...v3.34.2) (2026-11-30)
 
 ### Bug Fixes
