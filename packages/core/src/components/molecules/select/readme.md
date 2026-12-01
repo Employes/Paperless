@@ -97,6 +97,7 @@ graph TD;
   p-field-container --> p-tooltip
   p-helper --> p-tooltip
   p-helper --> p-icon
+  p-tooltip --> p-popover-container
   p-dropdown --> p-dropdown-menu-container
   p-button --> p-icon
   p-button --> p-loader

@@ -17,53 +17,9 @@ import {
 	Prop,
 	Watch,
 } from '@stencil/core';
-import { cva } from 'class-variance-authority';
 
 import { ThemedHost } from '../../../internal/themed-host.component';
-
-const popover = cva(
-	[
-		'inline-block px-2',
-		'text-xs',
-		'opacity-0 drop-shadow-3 transition-opacity',
-		'rounded-lg',
-
-		'z-tooltip',
-		'pointer-events-none',
-	],
-	{
-		variants: {
-			variant: {
-				default: `
-      max-w-[14.5rem] bg-storm-500 py-1 text-white
-      dark:bg-hurricane-400
-    `,
-				informative: `
-      max-w-[18rem] border border-solid border-storm-100
-      dark:border-hurricane-800
-    `,
-				error: 'w-full max-w-full',
-			},
-			strategy: {
-				fixed: 'fixed',
-				absolute: 'absolute',
-			},
-		},
-		compoundVariants: [
-			{
-				variant: ['default', 'informative'],
-				class: 'w-max',
-			},
-			{
-				variant: ['informative', 'error'],
-				class: `
-      bg-white py-2 text-storm-300
-      dark:bg-hurricane-800 dark:text-hurricane-200
-    `,
-			},
-		],
-	}
-);
+import { cn } from '../../../utils/cn';
 
 @Component({
 	tag: 'p-tooltip',
@@ -161,26 +117,24 @@ export class Tooltip {
 				data-filled={this.content?.length > 0 || this._hasContentSlot}
 			>
 				<slot name='trigger' />
+
 				<div
-					class={popover({
-						variant: this.variant,
-						strategy: this.strategy,
-					})}
+					class={cn(
+						`pointer-events-none z-tooltip inline-block opacity-0 transition-opacity`,
+						{
+							fixed: this.strategy === 'fixed',
+							absolute: this.strategy === 'absolute',
+							'w-full max-w-full': this.variant === 'error',
+							'w-max': this.variant !== 'error',
+						}
+					)}
 					data-placement={this.placement}
 					ref={el => this._load(el)}
 					role='popover'
 				>
-					<div class='flex gap-2 whitespace-normal'>
-						{this.variant === 'error' && (
-							<div
-								class='
-          w-[2px] bg-negative-red-500
-          dark:bg-negative-red-alternative
-        '
-							></div>
-						)}
+					<p-popover-container variant={this.variant}>
 						{this.content ?? <slot name='content' />}
-					</div>
+					</p-popover-container>
 				</div>
 			</ThemedHost>
 		);

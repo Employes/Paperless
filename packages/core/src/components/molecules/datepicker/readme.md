@@ -65,6 +65,7 @@ graph TD;
   p-field-container --> p-tooltip
   p-helper --> p-tooltip
   p-helper --> p-icon
+  p-tooltip --> p-popover-container
   p-button --> p-icon
   p-button --> p-loader
   p-calendar --> p-button

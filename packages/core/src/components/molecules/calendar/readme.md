@@ -46,6 +46,7 @@ graph TD;
   p-calendar --> p-tooltip
   p-button --> p-icon
   p-button --> p-loader
+  p-tooltip --> p-popover-container
   p-datepicker --> p-calendar
   style p-calendar fill:#f9f,stroke:#333,stroke-width:4px
 ```

@@ -37,9 +37,14 @@
  - [p-helper](../helper)
  - [p-table](../../organisms/table)
 
+### Depends on
+
+- [p-popover-container](../popover-container)
+
 ### Graph
 ```mermaid
 graph TD;
+  p-tooltip --> p-popover-container
   p-attachment --> p-tooltip
   p-calendar --> p-tooltip
   p-field-container --> p-tooltip

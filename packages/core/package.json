@@ -244,6 +244,10 @@
 			"import": "./dist/components/p-pagination-size.js",
 			"types": "./dist/components/p-pagination-size.d.ts"
 		},
+		"./components/p-popover-container.js": {
+			"import": "./dist/components/p-popover-container.js",
+			"types": "./dist/components/p-popover-container.d.ts"
+		},
 		"./components/p-profile.js": {
 			"import": "./dist/components/p-profile.js",
 			"types": "./dist/components/p-profile.d.ts"

@@ -1643,6 +1643,13 @@ export namespace Components {
          */
         "sizeOptions": number[];
     }
+    interface PPopoverContainer {
+        /**
+          * The variant of the popover
+          * @default 'default'
+         */
+        "variant": 'default' | 'informative' | 'error';
+    }
     interface PProfile {
         /**
           * The position of the dropdown
@@ -3505,6 +3512,12 @@ declare global {
         prototype: HTMLPPaginationSizeElement;
         new (): HTMLPPaginationSizeElement;
     };
+    interface HTMLPPopoverContainerElement extends Components.PPopoverContainer, HTMLStencilElement {
+    }
+    var HTMLPPopoverContainerElement: {
+        prototype: HTMLPPopoverContainerElement;
+        new (): HTMLPPopoverContainerElement;
+    };
     interface HTMLPProfileElement extends Components.PProfile, HTMLStencilElement {
     }
     var HTMLPProfileElement: {
@@ -3884,6 +3897,7 @@ declare global {
         "p-pagination-pages": HTMLPPaginationPagesElement;
         "p-pagination-pages-item": HTMLPPaginationPagesItemElement;
         "p-pagination-size": HTMLPPaginationSizeElement;
+        "p-popover-container": HTMLPPopoverContainerElement;
         "p-profile": HTMLPProfileElement;
         "p-radio": HTMLPRadioElement;
         "p-range": HTMLPRangeElement;
@@ -5643,6 +5657,13 @@ declare namespace LocalJSX {
          */
         "sizeOptions"?: number[];
     }
+    interface PPopoverContainer {
+        /**
+          * The variant of the popover
+          * @default 'default'
+         */
+        "variant"?: 'default' | 'informative' | 'error';
+    }
     interface PProfile {
         /**
           * The position of the dropdown
@@ -6966,6 +6987,7 @@ declare namespace LocalJSX {
         "p-pagination-pages": PPaginationPages;
         "p-pagination-pages-item": PPaginationPagesItem;
         "p-pagination-size": PPaginationSize;
+        "p-popover-container": PPopoverContainer;
         "p-profile": PProfile;
         "p-radio": PRadio;
         "p-range": PRange;
@@ -7054,6 +7076,7 @@ declare module "@stencil/core" {
             "p-pagination-pages": LocalJSX.PPaginationPages & JSXBase.HTMLAttributes<HTMLPPaginationPagesElement>;
             "p-pagination-pages-item": LocalJSX.PPaginationPagesItem & JSXBase.HTMLAttributes<HTMLPPaginationPagesItemElement>;
             "p-pagination-size": LocalJSX.PPaginationSize & JSXBase.HTMLAttributes<HTMLPPaginationSizeElement>;
+            "p-popover-container": LocalJSX.PPopoverContainer & JSXBase.HTMLAttributes<HTMLPPopoverContainerElement>;
             "p-profile": LocalJSX.PProfile & JSXBase.HTMLAttributes<HTMLPProfileElement>;
             "p-radio": LocalJSX.PRadio & JSXBase.HTMLAttributes<HTMLPRadioElement>;
             "p-range": LocalJSX.PRange & JSXBase.HTMLAttributes<HTMLPRangeElement>;

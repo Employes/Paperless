@@ -56,6 +56,7 @@ graph TD;
   p-field-container --> p-tooltip
   p-helper --> p-tooltip
   p-helper --> p-icon
+  p-tooltip --> p-popover-container
   p-button --> p-icon
   p-button --> p-loader
   style p-attachment fill:#f9f,stroke:#333,stroke-width:4px
