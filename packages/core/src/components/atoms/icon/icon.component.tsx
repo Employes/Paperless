@@ -76,7 +76,7 @@ export class Icon {
 			return;
 		}
 
-		svg = svg.replaceAll(/title="(.*)"/, '');
+		svg = svg.replaceAll(/title="(.*)"/g, '');
 		return (
 			<div
 				class={icon({
