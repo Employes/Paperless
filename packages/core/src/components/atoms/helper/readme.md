@@ -11,6 +11,7 @@
 | ----------- | ----------- | ------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
 | `placement` | `placement` | The placement of the helper popover   | `"bottom" \| "bottom-end" \| "bottom-start" \| "left" \| "left-end" \| "left-start" \| "right" \| "right-end" \| "right-start" \| "top" \| "top-end" \| "top-start"` | `'top'`      |
 | `strategy`  | `strategy`  | The strategy of the popover placement | `"absolute" \| "fixed"`                                                                                                                                              | `'absolute'` |
+| `variant`   | `variant`   | The variant of the popover            | `"default" \| "error" \| "informative"`                                                                                                                              | `'default'`  |
 
 
 ## Dependencies

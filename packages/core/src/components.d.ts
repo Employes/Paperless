@@ -1276,6 +1276,11 @@ export namespace Components {
           * @default 'absolute'
          */
         "strategy": Strategy;
+        /**
+          * The variant of the popover
+          * @default 'default'
+         */
+        "variant": 'default' | 'informative' | 'error';
     }
     interface PIbanIcon {
         /**
@@ -5246,6 +5251,11 @@ declare namespace LocalJSX {
           * @default 'absolute'
          */
         "strategy"?: Strategy;
+        /**
+          * The variant of the popover
+          * @default 'default'
+         */
+        "variant"?: 'default' | 'informative' | 'error';
     }
     interface PIbanIcon {
         /**

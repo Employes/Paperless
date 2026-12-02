@@ -10,6 +10,11 @@ import { ThemedHost } from '../../../internal/themed-host.component';
 })
 export class Helper {
 	/**
+	 * The variant of the popover
+	 */
+	@Prop() variant: 'default' | 'informative' | 'error' = 'default';
+
+	/**
 	 * The strategy of the popover placement
 	 */
 	@Prop() strategy: Strategy = 'absolute';
@@ -26,6 +31,7 @@ export class Helper {
 					class='flex'
 					placement={this.placement}
 					strategy={this.strategy}
+					variant={this.variant}
 				>
 					<p-icon
 						class='
