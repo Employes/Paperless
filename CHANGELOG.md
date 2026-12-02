@@ -3,6 +3,18 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [3.36.0](https://github.com/Employes/Paperless/compare/v3.35.3...v3.36.0) (2026-12-02)
+
+### Bug Fixes
+
+- **atoms/icon:** Remove title="" from icons ([55085c6](https://github.com/Employes/Paperless/commit/55085c610547115377450bd7f87f974a2a95c334))
+- **atoms/popover-container:** Set font size based on the variant ([953b18d](https://github.com/Employes/Paperless/commit/953b18db170f5cb7a081d575052463f671ddf2ef))
+- **molecules/field/container:** Make the helper use informative popover ([606d2cf](https://github.com/Employes/Paperless/commit/606d2cfafec7f404f5121c8885315a5272122986))
+
+### Features
+
+- **atoms/helper:** Add option to pass tooltip variant ([b7b927c](https://github.com/Employes/Paperless/commit/b7b927cccf30adb44760332ed8e73669f0690070))
+
 ## [3.35.3](https://github.com/Employes/Paperless/compare/v3.35.2...v3.35.3) (2026-12-02)
 
 ### Bug Fixes
