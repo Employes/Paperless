@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.36.1](https://github.com/Employes/Paperless/compare/v3.36.0...v3.36.1) (2026-12-02)
+
+### Bug Fixes
+
+- **atoms/icon:** Add global flag to replaceAll ([a9d9d9d](https://github.com/Employes/Paperless/commit/a9d9d9d0f4b44b2e6d7b656f9366d2433e6551c2))
+
 # [3.36.0](https://github.com/Employes/Paperless/compare/v3.35.3...v3.36.0) (2026-12-02)
 
 ### Bug Fixes
