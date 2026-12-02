@@ -71,8 +71,12 @@ export class Icon {
 
 	render() {
 		const hasTextSizeClass = /text-(xs|sm|base|lg|xl)/.test(this._el.className);
-		const svg = icons[this.variant];
+		let svg = icons[this.variant];
+		if (!svg) {
+			return;
+		}
 
+		svg = svg.replaceAll(/title="(.*)"/, '');
 		return (
 			<div
 				class={icon({
@@ -84,7 +88,7 @@ export class Icon {
 				style={{
 					'--tw-rotate': `${this.rotate}deg`,
 				}}
-				title={this.variant}
+				title={undefined}
 			></div>
 		);
 	}
