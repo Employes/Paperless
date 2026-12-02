@@ -210,6 +210,7 @@ export class FieldContainer {
 									<p-helper
 										class='flex flex-shrink-0'
 										placement='top'
+										variant='informative'
 									>
 										{helper}
 									</p-helper>
