@@ -4,14 +4,7 @@ import { cva } from 'class-variance-authority';
 import { ThemedHost } from '../../../internal/themed-host.component';
 
 const popover = cva(
-	[
-		'inline-block px-2',
-		'text-xs',
-		'drop-shadow-3',
-		'rounded-lg',
-
-		'pointer-events-none',
-	],
+	['inline-block px-2', 'text-xs', 'drop-shadow-3', 'rounded-lg'],
 	{
 		variants: {
 			variant: {
