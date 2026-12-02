@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.35.3](https://github.com/Employes/Paperless/compare/v3.35.2...v3.35.3) (2026-12-02)
+
+### Bug Fixes
+
+- **atoms/popover-container:** Remove pointer-events-none ([9182d27](https://github.com/Employes/Paperless/commit/9182d27c5281e3aad136eb11af0ed53cbb234fa6))
+
 ## [3.35.2](https://github.com/Employes/Paperless/compare/v3.35.1...v3.35.2) (2026-12-01)
 
 ### Bug Fixes

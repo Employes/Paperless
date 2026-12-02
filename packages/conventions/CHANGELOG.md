@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.35.3](https://github.com/Employes/Paperless/compare/v3.35.2...v3.35.3) (2026-12-02)
+
+**Note:** Version bump only for package @paperless/conventions
+
 ## [3.35.2](https://github.com/Employes/Paperless/compare/v3.35.1...v3.35.2) (2026-12-01)
 
 **Note:** Version bump only for package @paperless/conventions
