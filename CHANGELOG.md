@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.36.2](https://github.com/Employes/Paperless/compare/v3.36.1...v3.36.2) (2026-12-11)
+
+### Bug Fixes
+
+- **molecules/table/header:** fixed enable-export in story ([bc09c79](https://github.com/Employes/Paperless/commit/bc09c79bc9ca996d9b408f5c6caa5eb5d86aa8a2))
+- **molecules/table/header:** keep filter and export out flexbox if empty ([31458b6](https://github.com/Employes/Paperless/commit/31458b667f213a97b72fef1826bfef259cac118e))
+
 ## [3.36.1](https://github.com/Employes/Paperless/compare/v3.36.0...v3.36.1) (2026-12-02)
 
 ### Bug Fixes
