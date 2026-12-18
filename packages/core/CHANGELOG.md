@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.36.3](https://github.com/Employes/Paperless/compare/v3.36.2...v3.36.3) (2026-12-18)
+
+### Bug Fixes
+
+- **molecules/select:** Categories, values & placeholders now show an ellipsis correctly ([614fd25](https://github.com/Employes/Paperless/commit/614fd25a5de6c1c5d473302f325f572c5f02db5d))
+
 ## [3.36.2](https://github.com/Employes/Paperless/compare/v3.36.1...v3.36.2) (2026-12-11)
 
 ### Bug Fixes
