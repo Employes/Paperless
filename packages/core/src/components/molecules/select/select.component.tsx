@@ -43,19 +43,20 @@ const multiItem = cva([
 	'dark:bg-white/15',
 ]);
 
-const textContainer = cva('block w-full overflow-hidden text-start', {
+const textContainer = cva('block overflow-hidden text-start', {
 	variants: {
 		variant: {
 			placeholder: 'text-storm-400',
 			default: null,
+			category: null,
 		},
 		enableTextWrap: {
-			true: false,
-			false: 'text-ellipsis whitespace-nowrap',
+			true: 'w-full',
+			false: 'min-w-0 text-ellipsis whitespace-nowrap',
 		},
 		error: {
-			true: false,
-			false: 'dark:text-white',
+			true: null,
+			false: null,
 		},
 	},
 	compoundVariants: [
@@ -72,6 +73,11 @@ const textContainer = cva('block w-full overflow-hidden text-start', {
 			variant: 'default',
 			error: true,
 			class: 'dark:text-negative-red-alternative',
+		},
+		{
+			variant: ['placeholder', 'default'],
+			error: false,
+			class: 'dark:text-white',
 		},
 	],
 });
@@ -781,7 +787,7 @@ export class Select {
 						useContainer={false}
 						variant='category'
 					>
-						{item.text}
+						{this._getDisplay(item, false, false, true)}
 					</p-dropdown-menu-item>
 				);
 			}
@@ -847,7 +853,7 @@ export class Select {
 					onClick={() => this._selectAllChange()}
 				>
 					{this.selectAllIcon?.length ? (
-						<span class='flex items-center gap-2'>
+						<span class='flex min-w-0 items-center gap-2'>
 							<div class='flex w-6 justify-center text-lg'>
 								<p-icon variant={this.selectAllIcon} />
 							</div>{' '}
@@ -999,12 +1005,17 @@ export class Select {
 		this.selectAllChange.emit(this._allSelected);
 	}
 
-	private _getDisplay(item, isSelection = false, isSelectedInMenu = false) {
+	private _getDisplay(
+		item,
+		isSelection = false,
+		isSelectedInMenu = false,
+		isCategory = false
+	) {
 		let content = (
 			<div
 				class={textContainer({
-					variant: 'default',
-					error: !!this.error?.length && isSelection,
+					variant: isCategory ? 'category' : 'default',
+					error: !!this.error?.length && isSelection && !isCategory,
 					enableTextWrap: this.enableTextWrap && !isSelection,
 				})}
 			>
@@ -1018,9 +1029,9 @@ export class Select {
 			</div>
 		);
 
-		if (this.avatarKey) {
+		if (this.avatarKey && !isCategory) {
 			content = (
-				<span class='flex items-center gap-2'>
+				<span class='flex min-w-0 items-center gap-2'>
 					<p-avatar
 						letters={item[this.avatarLettersKey]}
 						size='sm'
@@ -1039,9 +1050,13 @@ export class Select {
 			);
 		}
 
-		if (this.iconKey && (!isSelection || this.showIconOnSelectedItem)) {
+		if (
+			this.iconKey &&
+			(!isSelection || this.showIconOnSelectedItem) &&
+			!isCategory
+		) {
 			content = (
-				<span class='flex items-center gap-2'>
+				<span class='flex min-w-0 items-center gap-2'>
 					{item[this.iconKey] && (
 						<p-icon
 							class={cn(
@@ -1073,7 +1088,8 @@ export class Select {
 		if (
 			(!isSelection || !!this.applyClassOnSelectedItem) &&
 			(!isSelectedInMenu || !!this.applyClassOnSelectedItemInMenu) &&
-			!!item?.[this.classKey]?.length
+			!!item?.[this.classKey]?.length &&
+			!isCategory
 		) {
 			return <div class={item[this.classKey]}>{content}</div>;
 		}

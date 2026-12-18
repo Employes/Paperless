@@ -7,6 +7,7 @@ const meta = {
 	args: {
 		label: 'Label',
 		'identifier-key': 'value',
+		'auto-select-first': false
 	},
 	parameters: {
 		docs: {
@@ -205,7 +206,7 @@ export const Categorized = {
 	}) => html`
 		<p-select
 			items=${JSON.stringify({
-				'category 1': [
+				'category 1 category 1 category 1 category 1 category 1 category 1 category 1 category 1 category 1 category 1 category 1 category 1 category 1 category 1 category 1 category 1 category 1 category 1 category 1 category 1 category 1 category 1 category 1 category 1 category 1 category 1 category 1 category 1 category 1 category 1': [
 					{
 						value: 'value',
 						text: 'Option 1 Option 2 Option 3 Option 1 Option 2 Option 3 Option 1 Option 2 Option 3 Option 1 Option 2 Option 3 Option 1 Option 2 Option 3 Option 1 Option 2 Option 3 Option 1 Option 2 Option 3 Option 1 Option 2 Option 3 Option 1 Option 2 Option 3 Option 1 Option 2 Option 3 ',
