@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.37.1](https://github.com/Employes/Paperless/compare/v3.37.0...v3.37.1) (2026-12-21)
+
+### Bug Fixes
+
+- **molecules/select:** Add `enableTextWrap` option to placeholder too ([623429a](https://github.com/Employes/Paperless/commit/623429a2869e2529356c904ba9a7605167ba4537))
+
 # [3.37.0](https://github.com/Employes/Paperless/compare/v3.36.3...v3.37.0) (2026-12-21)
 
 ### Features
