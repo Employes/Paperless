@@ -387,6 +387,7 @@ export class Select {
 				class={textContainer({
 					variant: 'placeholder',
 					error: !!this.error?.length,
+					enableTextWrap: this.enableTextWrap,
 				})}
 			>
 				{this.placeholder}
