@@ -7,9 +7,9 @@
 
 ## Properties
 
-| Property               | Attribute | Description               | Type                                                                                                                                                                                        | Default     |
-| ---------------------- | --------- | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
-| `variant` _(required)_ | `variant` | The icon the be displayed | `"calculator" \| "calendar" \| "clock" \| "coins" \| "file" \| "file-invoice" \| "file-notes" \| "folder" \| "payment" \| "search" \| "sick-leave" \| "table" \| "tag" \| "task" \| "user"` | `undefined` |
+| Property               | Attribute | Description               | Type                                                                                                                                                                                                  | Default     |
+| ---------------------- | --------- | ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------- |
+| `variant` _(required)_ | `variant` | The icon the be displayed | `"calculator" \| "calendar" \| "clock" \| "coins" \| "file" \| "file-invoice" \| "file-notes" \| "folder" \| "payment" \| "plus" \| "search" \| "sick-leave" \| "table" \| "tag" \| "task" \| "user"` | `undefined` |
 
 
 ## Dependencies

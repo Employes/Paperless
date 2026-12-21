@@ -7,6 +7,7 @@ import fileNotes from '../assets/illustrations/file-notes.svg';
 import file from '../assets/illustrations/file.svg';
 import folder from '../assets/illustrations/folder.svg';
 import payment from '../assets/illustrations/payment.svg';
+import plus from '../assets/illustrations/plus.svg';
 import search from '../assets/illustrations/search.svg';
 import sickLeave from '../assets/illustrations/sick-leave.svg';
 import table from '../assets/illustrations/table.svg';
@@ -24,6 +25,7 @@ export default {
 	'file-notes': fileNotes,
 	folder,
 	payment,
+	plus,
 	search,
 	'sick-leave': sickLeave,
 	table,
