@@ -1,6 +1,6 @@
 {
 	"name": "@paperless/angular",
-	"version": "3.36.3",
+	"version": "3.37.0",
 	"resolutions": {
 		"jasmine-core": "5.0.0"
 	},

@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [3.37.0](https://github.com/Employes/Paperless/compare/v3.36.3...v3.37.0) (2026-12-21)
+
+### Features
+
+- **atoms/illustration:** Add plus sign ([db8e075](https://github.com/Employes/Paperless/commit/db8e07504c743a6c02a9c0afb907d9c870b3cec7))
+
 ## [3.36.3](https://github.com/Employes/Paperless/compare/v3.36.2...v3.36.3) (2026-12-18)
 
 ### Bug Fixes

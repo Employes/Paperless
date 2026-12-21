@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [3.37.0](https://github.com/Employes/Paperless/compare/v3.36.3...v3.37.0) (2026-12-21)
+
+**Note:** Version bump only for package @paperless/react
+
 ## [3.36.3](https://github.com/Employes/Paperless/compare/v3.36.2...v3.36.3) (2026-12-18)
 
 **Note:** Version bump only for package @paperless/react
