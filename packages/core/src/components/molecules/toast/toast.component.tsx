@@ -124,8 +124,9 @@ export class Toast {
 							<div
 								class='
           flex-shrink-0 cursor-pointer p-2 text-storm-200
-          hover:text-storm-500 hover:text-white
+          hover:text-storm-500
           dark:text-hurricane-200
+          dark:hover:text-white
         '
 							>
 								{this.actionLoading ? (
