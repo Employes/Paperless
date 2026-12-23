@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.38.1](https://github.com/Employes/Paperless/compare/v3.38.0...v3.38.1) (2026-12-23)
+
+### Bug Fixes
+
+- **molecules/toast:** Set c orrect hover color for dark/light mode ([e13d035](https://github.com/Employes/Paperless/commit/e13d035fc1244692aeb6a7a2e7bf8bb53f078f7a))
+
 # [3.38.0](https://github.com/Employes/Paperless/compare/v3.37.1...v3.38.0) (2026-12-23)
 
 ### Features
