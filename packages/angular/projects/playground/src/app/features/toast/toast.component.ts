@@ -1,4 +1,4 @@
-import { Component, inject } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
 
 import {
 	PButton,
@@ -28,6 +28,25 @@ export class ToastComponent {
 			variant,
 			{
 				delay: 'infinite',
+			}
+		);
+	}
+
+	showActionToast() {
+		const loading = signal(false);
+		this._toast.show(
+			'Action with loading',
+			'This one has an action',
+			PToastVariants.Positive,
+			{
+				delay: 'infinite',
+				action: async dir => {
+					loading.set(true);
+					await new Promise(resolve => setTimeout(resolve, 1000));
+					loading.set(false);
+					dir?.doDismiss();
+				},
+				actionLoading: loading,
 			}
 		);
 	}

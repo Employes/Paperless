@@ -1,5 +1,7 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 /* eslint-disable @typescript-eslint/no-duplicate-enum-values */
+import { Signal } from '@angular/core';
+
 import { IconFlipOptions, IconVariant, RotateOptions } from '@paperless/core';
 
 import { PToastDirective } from './directives';
@@ -17,7 +19,7 @@ export enum PToastVariants {
 export type PToastActionFunction = (
 	directive?: PToastDirective,
 	data?: any
-) => void;
+) => void | Promise<void>;
 
 export interface PToastOptions {
 	delay?: number | 'infinite';
@@ -25,6 +27,7 @@ export interface PToastOptions {
 
 	enableAction?: boolean;
 	action?: PToastActionFunction;
+	actionLoading?: Signal<boolean>;
 	actionData?: any;
 
 	icon?: {

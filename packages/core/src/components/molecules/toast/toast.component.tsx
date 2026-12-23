@@ -64,6 +64,11 @@ export class Toast {
 	@Prop() actionIcon: IconVariant = 'negative';
 
 	/**
+	 * Wether the action is loading
+	 */
+	@Prop() actionLoading: boolean = false;
+
+	/**
 	 * Icon flip
 	 */
 	@Prop() actionIconFlip: IconFlipOptions;
@@ -123,11 +128,15 @@ export class Toast {
           dark:text-hurricane-200
         '
 							>
-								<p-icon
-									flip={this.actionIconFlip}
-									rotate={this.actionIconRotate}
-									variant={this.actionIcon}
-								/>
+								{this.actionLoading ? (
+									<p-loader />
+								) : (
+									<p-icon
+										flip={this.actionIconFlip}
+										rotate={this.actionIconRotate}
+										variant={this.actionIcon}
+									/>
+								)}
 							</div>
 						)}
 					</div>

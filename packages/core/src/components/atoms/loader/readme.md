@@ -29,6 +29,7 @@
  - [p-table](../../organisms/table)
  - [p-table-cell](../../molecules/table/cell)
  - [p-table-header](../../molecules/table/header)
+ - [p-toast](../../molecules/toast)
 
 ### Graph
 ```mermaid
@@ -42,6 +43,7 @@ graph TD;
   p-table --> p-loader
   p-table-cell --> p-loader
   p-table-header --> p-loader
+  p-toast --> p-loader
   style p-loader fill:#f9f,stroke:#333,stroke-width:4px
 ```
 

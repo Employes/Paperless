@@ -28,14 +28,14 @@ export class PToastDirective implements OnInit {
 		setTimeout(() => this.doDismiss(), delay);
 	}
 
-	onAction() {
+	async onAction() {
 		const actionFunc = this.actionFunc();
 		if (this.dismissOnAction() && !actionFunc) {
 			return this.doDismiss();
 		}
 
 		if (actionFunc) {
-			actionFunc(this, this.actionData());
+			await actionFunc(this, this.actionData());
 		}
 	}
 

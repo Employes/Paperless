@@ -7,6 +7,7 @@
 		[actionIcon]="toast.options.icon?.variant"
 		[actionIconFlip]="toast.options.icon?.flip"
 		[actionIconRotate]="toast.options.icon?.rotate"
+		[actionLoading]="toast.options.actionLoading?.()"
 		[content]="toast.content"
 		[delay]="toast.options.delay ?? 5000"
 		[dismissOnAction]="toast.options.dismissOnAction ?? true"

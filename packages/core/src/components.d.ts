@@ -2685,6 +2685,11 @@ export namespace Components {
          */
         "actionIconRotate": RotateOptions1;
         /**
+          * Wether the action is loading
+          * @default false
+         */
+        "actionLoading": boolean;
+        /**
           * The content of the toast
          */
         "content"?: string;
@@ -6831,6 +6836,11 @@ declare namespace LocalJSX {
           * Icon rotate
          */
         "actionIconRotate"?: RotateOptions1;
+        /**
+          * Wether the action is loading
+          * @default false
+         */
+        "actionLoading"?: boolean;
         /**
           * The content of the toast
          */
